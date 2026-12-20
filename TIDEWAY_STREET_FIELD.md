@@ -1,0 +1,503 @@
+# Tideway street and shop windows
+
+Start at the west ticket window, walk to the tram, follow the boarding kerb
+past the shops and look back across the rails. At 20:12 a passenger should
+be able to find a ticket machine, choose the right platform and tell which
+shops still trade. The street has to make sense at pavement height and at
+a shallow angle through wet glass.
+
+See the [terminal](TIDEWAY_FIELD.md), [harbour](TIDEWAY_HARBOUR_FIELD.md),
+[plan](tideway.svg), [earlier generated targets](TIDEWAY_PHOTO.md) and
+[graphics source review](../GRAPHICS_COLLECTION.md).
+
+## Checklist
+
+- [x] Compare real facades, street-running trams, ticket windows and night lighting.
+- [x] Trace visible surface conflicts to the builders in [TidewayStreet.js](../../src/world/maps/TidewayStreet.js).
+- [x] Check where water runs, which parts carry weight and where customers and staff could stand.
+- [x] Read the exterior timetable, route strip, machine, booth and shop notices together.
+- [x] Compare the energy thrown by lit signs and pendants with the actual luminous areas.
+- [x] Check twelve standing positions and a separate reflection angle against collision and floor heights.
+- [x] Inspect all six rendered views at 1088 × 612, including the street, checkout and ticket information.
+- [x] Check the revised checkout, office, timetable and street from twelve positions for overlapping faces.
+- [x] Measure where rain reaches the pavement by the counter and where the building keeps the till dry.
+- [x] Retake the shop checkout and the booth after the close review.
+- [x] Check seat and screen sections, case supports, individual price tickets, merchandise volume and the shop's closed door.
+- [x] Compare the projected tram door against the loaded leaves and check parallax through both windows.
+- [x] Inspect eight standing views of the grill, newsagent and lanterns. Compare the same camera angles at the shop windows and enlarge the areas around the fixtures.
+- [x] Trace the cold pans, serving utensils, shelf, chiller base and pulls through the loaded meshes.
+- [x] Check every drink in the grill cabinet for support. Separate the bottle and can finishes from the paper shelf tickets.
+- [x] Reduce the two price boards. Test the prices from the seats and queue and check the worktop lighting.
+
+The first set of captures predates the smaller signs and the two distinct
+return destinations. In that pass, the approaching camera sees 3 Junction
+and car 2741. Its destination strip is
+distinct against the cab, with median display luma 44.7 and 95th percentile
+232.9 across the strip. The cab glass is much darker at 30.0 and 57.5.
+The roof lamps, tactile kerb, wet rail and the drain each have a distinct
+highlight width. The platform case and booth agree on stops and fares.
+The first look through the mart window revealed a plain red cylinder
+and repeating coloured blocks where the eye expects a label, slots and
+recognisable packets. The closed booth borrowed its bookcase from the
+flats above the shops. Those two views prompted a second pass at the
+checkout and the ticket office.
+
+## Photographic checks
+
+| Evidence | What to look for on the walk |
+| --- | --- |
+| [Leadenhall Market](https://polyhaven.com/a/leadenhall_market) | The door pull fastens to the stile. Small gold lettering, a warm lantern reflected above the door and the darker room beyond all occupy different depths. Look along the shop glass to see if the handle, sticker and reflection slide past one another correctly. |
+| [Modern Evening Street](https://polyhaven.com/a/modern_evening_street) | Mortar, slab faces, kerb joints and dirt at the edge have different scales. The wall gets darker beside the foot of a post. Follow a gutter through a change of slope. |
+| [Dresden Station Night](https://polyhaven.com/a/dresden_station_night) and [Metro Vijzelgracht](https://polyhaven.com/a/metro_vijzelgracht) | Pools below lamps have an identifiable source. A polished floor can carry long highlights across several slabs while the platform centre stays quiet. Check for a bright patch above an opaque shade and for an entire wall glowing from a small display. |
+| [Lyon tram](https://commons.wikimedia.org/wiki/File:Tram_lyon_04.jpg), [Hong Kong stop](https://commons.wikimedia.org/wiki/File:HK_SW_Tram_Station_60421.jpg) and [Etihad Campus arrivals](https://commons.wikimedia.org/wiki/File:Etihad_Campus_Metrolink_station_train_arrival_time_2023.jpg) | Destination and route number occupy a small part of the car. Check the same destination behind the windscreen, on the platform and inside the saloon. |
+| [Nuoro](https://commons.wikimedia.org/wiki/File:Biglietterie_autostazione_ARST_Nuoro.jpg) and [Plymouth](https://commons.wikimedia.org/wiki/File:2016_at_Plymouth_Coach_Station_-_ticket_office.JPG) | At a closed window the grille, opening hours and nearby machine explain where to go next. The passenger should read the notice without looking through the transaction grille. |
+| [Mansion House](https://commons.wikimedia.org/wiki/File:Mansion_House_tube_ticket_hall.jpg) and [West Kensington](https://commons.wikimedia.org/wiki/File:West_Kensington_tube_station_gateline_-_cropped.jpg) | Follow the route from printed information to the machines. Keep operational notices together, with usable space in front of them. |
+| [Nisa stores](https://www.nisalocally.co.uk/retailers/) and [a grocery till in Nigeria](https://commons.wikimedia.org/wiki/File:Cashier_stand_in_a_Nigerian_Grocery_store.jpg) | Packs sit in small groups behind narrow price strips. Repeated designs identify a line of stock. Look for folds, changes in setback and a gap where a packet has sold. |
+| [NSK checkout](https://commons.wikimedia.org/wiki/File:NSK_Trade_City_Kota_Damansara_-_Cashier_Counter.jpg) and [a card terminal in Laos](https://commons.wikimedia.org/wiki/File:Credit_card_terminal_in_Laos.jpg) | Trace which person uses each device. Look for the counter's clear area, the clerk's controls and the customer's keypad. The equipment references come from several countries. The hours, currency and service information here belong to Tideway. |
+| [Vienna kebab shop](https://commons.wikimedia.org/wiki/File:Wien_Bellaria_Kebab_Pizza_Dez2006.jpg), [heated wells](https://commons.wikimedia.org/wiki/File:Heisse-theke-bain-marie.jpg) and [cold service](https://commons.wikimedia.org/wiki/File:Salad_bar.JPG) | The extraction hood follows the heat source. Look down the guard to its mounting channel and follow the pan rims along the worktop. Separate cooking, cold fillings, payment and pickup. |
+| [Ramen shop](https://commons.wikimedia.org/wiki/File:Ramen_Shop_%288212802557%29.jpg), [kebab menu](https://commons.wikimedia.org/wiki/File:Kebab_menu_France.jpg) and [Belle's Diner](https://commons.wikimedia.org/wiki/File:Belle%27s_Diner%2C_French_Market_Place%2C_New_Orleans%2C_24_May_2016_-_Menu_board.jpg) | A menu belongs where customers choose. Compare the table sight lines and wall space around the individual slips, the framed French price lists and the grouping of the diner's dishes in columns. |
+| [Preparing a salad bar](https://commons.wikimedia.org/wiki/File:US_Navy_031119-N-4768W-008_Mess_Management_Specialist_1st_Class_Pearlie_Lewis%2C_from_Santa_Clara%2C_Calif.%2C_adds_a_creative_touch_to_the_salad_bar_in_the_wardroom_aboard_USS_John_C._Stennis_%28CVN_74%29.jpg) and [commercial display refrigerator](https://www.truemfg.com/product/gdm-49-hctsl01/) | Sliced cucumber, chopped tomato and shredded greens have different edge shapes and heights. The drink cabinet has a plain coated side, a narrow handle on each door and a grille across the base. |
+| [Dickson Newsagency](https://commons.wikimedia.org/wiki/File:Interior_of_Dickson_Newsagency_January_2025.jpg) and [drinks in a refrigerated display](https://commons.wikimedia.org/wiki/File:Energy_drinks_in_Thailand.jpg) | Headlines and prices occupy a small part of the customer's view. Look for groups of one title, rounded shoulders on drink bottles, changes in depth where items have sold and shelf-edge tickets. |
+
+The panorama comparisons use perspective views projected from the 8192 × 4096
+tonemapped photographs at 1088 × 612. For a detail check, take display luma
+Y′ = 0.2126 R + 0.7152 G + 0.0722 B on the 8-bit image. Blur the whole
+image by a Gaussian of σ = 1.1 pixels. Measure the median absolute difference
+from the original inside a crop. A paving slab in Modern Evening Street gave
+6.16 code values, a patch of stone in the Leadenhall gutter 3.61 and a worn
+platform surface at Dresden 0.97. This range argues for leaving
+polished and worn areas quieter than textured slabs. Distance, illumination,
+exposure, rain and camera processing differ between the photographs.
+
+## Walking the frontage
+
+**At the kerb.** The boarding area falls to the 120 mm pavement at 1 in
+12. Follow the gutter to the open grating at x −1. The smaller valve box
+sits in the patched trench. The separate inspection hatch by the pharmacy
+is now at (1.2, 24.73), clear of both and out of the doorway. A chequered
+cover should look closed. The gaps between the ribs of a gully take water. Curled
+leaves sit on individual stone tops along the gutter. Removing pavement
+advertising keeps the approach unobstructed.
+
+**At the seats.** The five waiting banks have pressed drainage pans
+502 mm wide. Measure from the finished pavement or raised platform.
+The centre of a pan is 470 mm high and the arm peaks at 676 mm. A
+takeaway cup with a 90 mm rim is 112 mm tall including the lid. Compare
+[Inclusive Mobility §11.5](https://www.gov.uk/government/publications/inclusive-mobility-making-transport-accessible-for-passengers-and-pedestrians),
+which recommends a majority of seats at 470–480 mm, an armrest about
+200 mm above the seat, a width of at least 500 mm and drainage outdoors.
+The [loaded fixture](../../tools/qa/tideway_harbour.mjs) measures the five
+seat pans and armrests as well as a cup, quay rail and windbreak.
+
+**At the shelter.** The 12 mm windbreak has 46 × 36 mm mullions and a
+41 × 42 mm rail. Keep an eye on the edge of the timetable case when
+walking past. The thick double surface used to throw several highlights
+from one lamp across the paper. One optical interface, separate exposed
+and sheltered cover treatments and a rougher finish on the case temper
+the reflection. The upper hangers and side clamps belong on the frame.
+Try `caseFace` as well as the low angle. The station wall case carries
+the timetable, so there is no second stop placard on the screen.
+
+**At a doorway.** Each recess is 1.04 × 0.75 m. The field tiles now stop
+at the jambs and leave the mosaic visible. The 0.90 × 2.32 m leaf has a
+lining above it and the pull fastens to the frame. Stickers stand 1 mm off
+the pane. Steel uprights run through, with the horizontal bars cut to
+their clear span. Meeting shopfronts share a party line. End caps are
+reserved for exposed edges and the coping flashing turns the corner.
+
+**At no. 47, the laundry.** The bench ends before the door. Its seat is
+476 mm above the tiles. The washers sit on rubber pads with a 45 mm
+stacking kit below each dryer. A coin price list has a matching change
+machine with display, note slot and return tray.
+
+**At no. 45, Harbour Mart.** A 24-hour shop now posts the same hours on
+its door. Extending this interior 240 mm to 2.84 m gives the cashier
+840 mm behind the worktop and roughly 820 mm past the end of the island.
+The worktop is 896 mm above the tile. The touchscreen, printer tear bar
+and drawer face the clerk. The scanner glass rises 10 mm above a strip
+left clear for purchases. With no transaction in progress the customer sees a
+welcome and £0.00, with a separate tilted PIN pad ready for a card.
+The rear cabinet has numbered shutters. Newspapers have their own rack.
+The chiller pulls return to their door stiles at both ends.
+
+To check access, project the shop triangles between y 0.17 and 1.94 m
+onto a floor plan. A 660 mm diameter circle can pass from just inside
+the door behind the island to either side of the till. This held at
+10, 5 and 2.5 mm grid spacing. The window display narrows to about
+475 mm and ends at the crates. Follow the wider aisle past the chillers.
+At eye heights of 1.42, 1.61 and 1.78 m above the tiles, all 270 test
+rays from the clerk and customer positions reached the intended parts.
+Each height used a three-by-three grid on four clerk controls and six
+customer-facing surfaces, including the curved sleeve on the tin.
+
+Three shelves carry eight kinds of bars. The same entry selects each
+wrapper and price ticket. The print extends over the top fold because a
+standing player sees the packets from above. The collection tin by the
+printer supports Coastwatch Rescue.
+Check the coin slot, short tether and numbered sleeve against
+[section 3.1.4 of the collection guidance](https://www.fundraisingregulator.org.uk/code/all-fundraising/processing-donations).
+The [Lotto draw reference](https://www.national-lottery.co.uk/games/lotto/about-lotto)
+gives Wednesday and Saturday at 20:00.
+At 20:12 the terminal offers tickets and results without promising a
+specific jackpot that night.
+
+The second night inspection covered seven player views. In `checkout`
+the inactive total reads £0.00 and the PIN pad is ready. The close
+views show the tin's tether, the slot, folded wrappers and small prices.
+In the wrapper crop (194, 318)–(558, 504), the 90th percentile of the
+absolute luma difference from the 1.1 pixel blur rose from 9.34 to
+18.28 and the median from 0.88 to 1.11. Median saturation, measured as
+(max − min) / max of the three channels, fell from 0.19 to 0.11.
+This change tracks the introduction of print on previously broad colour
+blocks. Exposure and lighting also changed. The same review exposed
+unsupported stock and two competing promotions. The cases now sit on
+the rear shelf and both promotions are gone.
+
+**At no. 43, the noodle counter.** Six 750 mm stools face a 1.056 m
+counter. The centre spacing is about 917 mm, with 760 mm from the seat
+edge to the glass. The curtain rail hangs inside the doorway. Three
+pendants each serve a pair of places. The menu sits on the battens
+above the middle seats and leaves timber visible at each end.
+
+The two silk lanterns flanking the entrance hang from short iron arms.
+The first night camera flattened the cloth into light pink. The new
+vertex colours reduce the glow to about 44% of its former value on average
+at the waist and darken the doubled cloth behind each gilt rib.
+
+The near lantern in the earlier `frontages` frame at 91° gave median RGB
+(253, 175, 172) across (592, 179, 645, 226). The retake at 95° gave
+(244, 83, 75) after matching the field. To align the view, keep the middle
+tan(45.5°) / tan(47.5°) of both dimensions and resample bicubically to
+1088 × 612. The body is now red and the rib shadows survive across the
+bright centre. The tassel stays much darker.
+
+**At no. 37, the grill.** Three covered 325 × 530 mm hot wells face the
+spit and its overhead extractor. A clear wrap station separates them
+from six 265 × 325 mm filling pans. A sloped glass
+guard sits in a channel fixed to the worktop. Three brackets bear the
+12 mm shelf above. Check the handover space beside the till. The cook
+can reach the drinks without crossing the customer queue. The window
+ledge has its own brackets fixed to mullions.
+
+The first close shot still showed six similar peaked mounds. Look at
+`grillWells` for changes in the outlines. Spoons serve loose corn and
+olives. Four pairs of spring tongs rest in the cabbage, cucumber, tomato
+and lettuce. Each pan has a scooped surface under the top layer of cuts.
+The folded leaves and wedges reach above the rolled rim in places.
+
+Rays through the assembled shelf at x 30.736, 28.990 and 26.584 m
+find the upper face of each bracket and the underside of the shelf
+at y 1.456 m. The guard meets its channel at y 1.026 m. The six cold
+pan lips are at y 1.059 m. All five 11 mm gaps expose the worktop
+at y 1.020 m. Projecting the 19,877 triangles
+between y 0.17 and 1.94 m onto a 10 mm grid, then a 5 mm grid,
+left a path for a 660 mm circle from inside the door to the till,
+chiller, preparation surface, hot wells and spit. This slice grew by
+2,446 triangles after revising the chiller and cold wells. Both use
+existing materials. The count includes surrounding fixtures and skips
+triangles wholly above or below that height range.
+
+The grill and mart formerly had a single picture of the entire fridge
+stock across each door. Each cabinet now holds six physical shelves.
+Bottles and cans share labels and prices with the newsagent. The two
+shops use the existing street atlas and draw batches. The stock receives
+the room lighting. Narrow jamb lights and a small thermostat replace
+a broad luminous header. The handles return to the door stiles.
+
+At the grill, the fourth shelf up has a cola bottle set back behind
+the front row. Its base at (23.3325, 1.226, 27.8419) projects near
+(484, 308) in `grillChiller`. The pale band directly below the bottle
+is the shelf. A vertical test at eight points on each base found all
+66 containers seated on the six shelves, with nine more cans resting
+on the ones below. All 600 points reached a supporting triangle at
+the same height.
+
+The two street cabinets share a material with the printed cards.
+`chillerFinish` in [TidewayStreet.js](../../src/world/maps/TidewayStreet.js)
+uses the wrap coordinates to distinguish the glossy shoulders of
+the bottles from the sleeves, caps and lacquered cans. The common
+specular filter still widens the highlights at a distance. In the
+loaded print mesh, 8,592 triangles at the grill and 17,184 at the
+mart use the drink finishes. The vertices and centre of each triangle
+agree on whether it belongs to a bottle, can or printed card. Shelf
+tickets and other paper goods keep the original finish.
+
+True's GDM-49 reference measures 1,374 × 754 × 1,994 mm. The two-door
+grill cabinet measures 1,352 × 640 × 2,072 mm excluding the pulls.
+Both use 305 mm pulls. The camera at `grillGlass` had shown a large
+black rectangle at the end of the counter. The side now has a narrow
+folded return and the same satin powder finish as the removable grille
+below. Check the pale shelf lining through the door and the base against
+the tiled floor. The plinth sits 36 mm in from the outside face.
+
+For `grillChiller`, stand at (24.30, 0.14, 24.12) and
+look at (23.15, 1.24, 27.73) at 52°. For `grillCounter`, step to (26, 0.14, 24.16)
+and look at (26, 1.16, 27.10) at 66°. At these two stands, rays aimed
+through the window at 106 mm above each stocked shelf met 47 and 36
+drink containers respectively within 50 mm of their targets. From the
+second position rays also reach both spoons and the eight tong arms.
+The camera framing crops the row. To see all six pans, move to
+(26.82, 0.14, 24.79) and look at (27.67, 1.08, 27.06) at 55°.
+Rain, reflections and the window frame can still obscure detail.
+
+**Reading the prices.** The two boards formerly stretched 5.42 m and
+7.05 m across the rear walls for six dishes each. The noodle bar panel
+now measures 2.60 × 0.424 m. The grill's 3.05 × 0.41 m panel sits over
+the cold fillings and till, clear of the spit and drinks. A 16 mm
+surround and 36 mm case seat each panel against the wall. The
+[assembled fixture](../../tools/qa/tideway_harbour.mjs) checks the panel,
+the surround and exposed wall to each side.
+
+In a CPU raster of the two price strips, the numerals occupied 14 rows
+with all three channels above 110 out of 255. Accounting for the atlas
+inset gives about 47 and 49 mm high figures, down from 98 and 113 mm.
+At 1088 × 612 and 95° horizontal field, facing each price from the six
+stools or seven points in the grill queue gives a median projected
+height of 10 and 11 px respectively. These are estimated letter heights
+at eye levels of 1.54 and 1.715 m in the model.
+
+Four eye heights per place and two rays each for the name and price
+of every dish gave 1,248 clear sight lines. This checks the imagined
+customers' view inside the shops. From the pavement, lamps and
+mullions cover some of the prices. At 25 positions per shop along
+z 24.67 m, between 16 and 22 of 24 rays reached the noodle menu and
+18 to 24 reached the grill menu.
+
+Look west along the glass from the pavement. The east tram faces the
+fenced yard on this side, so the three sets of doors here stay shut.
+The old reflection showed every door open. The [tram](../../src/world/maps/TidewayTram.js)
+has two 500 mm windows per closed pair, a rubber centre seal and a
+maroon panel below each window. The reflection now includes that
+structure. A ray travelling through the 22 mm recess has to clear both
+edges of a window. Above 1.10 m the body leans in by 3.5°.
+
+Six rays at each of twelve doorways confirmed nine open and three shut
+in the loaded meshes. For the nearest shut pair in `grillGlass`, mirror
+the eye across z 25.65. Aim at x 17.90 ± 0.64, y 0.305 to 2.405, z 22.75
+in 20 mm steps. Compare the reflection's opening to whether each ray
+hits glazing first. Agreement rose from about 52% with an open doorway
+to 6,617 of 6,890 samples (96.0%) with the closed leaves. Small stickers
+and rounded corners remain simplified. The comparison measures shape
+and alignment before rain and lighting.
+
+The 54° rainy `grillGlass` image showed the leaves in the right place,
+yet the space behind them still looked like a flat panel. The reflection
+now traces a ray across the saloon to its floor, ceiling, opposite side
+or cab bulkhead. Aisle rails, seat backs and stanchions occupy different
+depths. The far and near structures move against one another as the
+viewer walks. A separate OpenGL ES 3.2 check of this shader at the same
+6,890 samples kept the same binary opening agreement before filtering.
+This analytic approximation omits small hardware, dynamic occupants and
+the exact view through the other side of the tram.
+
+**Through the concourse newsagent window.** Check the [closed shop](../../src/world/maps/TidewayNews.js)
+from `newsDoor`, `newsRegister`, `newsRack` and `chiller`. The door has
+a 28 mm tubular pull with screw collars on the stile. Two bands of plain
+safety film mark the adjacent windows. The glass uses the same two-face
+reflection and handling marks as the transaction screens, with the
+original plate breakage. Breaking the top pane takes the hours sticker
+with it. A round reset restores the sticker, leaving the adjacent film
+in place throughout.
+
+The previous rack showed the unprinted undersides of three solid stacks.
+The new stand faces the window. Two sled feet carry a braced, tilted
+tray with a turned lip. The editions have three, one and five copies.
+A ray through the centre of each printed surface finds a sheet 0.5 mm
+behind it, then the remaining layers at 4.2 mm intervals, ending on the
+tray. Each paper has a curved fold and the top copy curls up at one
+corner. Snack packets have two sides meeting along their crimps. The
+small confectionery tickets measure 87 × 35 mm. The shop's own chiller
+has no advertising header. Its glass doors and narrow light strips keep
+the stocked shelves visible after closing.
+
+These are sightline and construction checks on scenery behind glass. The
+shops remain outside the playable route. The clearances are measurements
+of the model and carry no building-code claim.
+
+## At the window after the scale pass
+
+The eight standing views below ran on native Medium at 1088 × 612 in
+rain at night. All eight positions passed the standing test. There were
+no browser errors. This pass prompted the final change to the grill's
+pans and cabinet. Pixel rectangles run from the top left to the
+exclusive lower right. Near-white means all three channels reached 248
+or higher out of 255.
+
+| View and field | Observation at player height | What to check close up |
+| --- | --- | --- |
+| `newsDoor`, 95° | Reflections cross the transom. The closure notice stands in front of the books and the door pull turns back into the stile. | The grip at the right of the door is dark. The smaller hours need a closer look than the closure heading. |
+| `newsRack`, 95° | Three headlines face the glass. The right foot is visible below the stand. The former solid block hid the floor. | The folded edges are fine and the frame hides part of the left support. The articles use simulated columns below the headlines. |
+| `newsRegister`, 95° | Dots mark the glass in front of the card terminal. Gaps and bag shoulders now break up the rows under the books. | Some publications repeat. Shelf tickets shrink to a few pixels at this distance. |
+| `chiller`, 44° | The newsagent's stock still catches light from the inside of the doors. The header now carries only a temperature display. | In (646, 238, 686, 596), the near-white area along the right edge fell from 22.5% to 11.4%. A vertical mullion still obscures the centre. |
+| `grillGlass`, 54° | The near counter carries a till and keypad. Red and blue labels turn round bottle shoulders. The reflection shows the poles behind the window seals. | Near-white coverage in the former fridge header (306, 141, 415, 214) fell from 30.0% to zero. The reflected tram is faint against the cream wall. |
+| `grillCounter`, 66° and `grillChiller`, 52° | Trays and the customer keypad face the window. The fridge shows caps, price strips, a setback row and gaps. | At the oblique angle, the first version's shallow trays still showed peaked polygon faces. The cream liner makes contact under a rear bottle hard to judge. |
+| `frontages`, 95° | The paper lanterns retain red centres. Looking toward the street axis, the inner cab to the left has red rear lamps. | The pale hours sheet on the door is only readable from closer to the shop. |
+
+The three earlier newsagent views used 60°. To compare shapes, centre
+the later shots on the same direction and keep the middle
+tan(30°) / tan(47.5°) of each dimension. This enlargement cannot recover
+the smaller print. The two matched measurements above use the original
+44° and 54° frames at full resolution. The lamp bake, glass and camera
+grade also changed between passes.
+
+## Route and time
+
+The [service data](../../src/world/maps/TidewayService.js) supplies the
+booth hours, prices, stops, calling points and next tram. At 20:12 sales
+have closed. A passenger can look for a machine, then platform A for
+Junction via Palace and Victoria at 20:14. Platform B leads to Old Port
+via East Bank at 20:21. Pier 06 is the interchange. The six-stop line
+fits the inclined strip above the windows in the tram, with the network
+map by the cab. A separate Harbour Junction on the wider map made the
+old destination ambiguous.
+
+The ticket window closed at 20:00. Through the glass, look for the chair
+facing a dark screen with a standby light, a ticket printer and paper
+trays on the drawers. A separate layer 1.6 m into the simulated room
+keeps the furniture in front of the notices as the player walks by.
+The rear wall has a printed 20:12 service bulletin in place of a frozen
+clock. Fitting the same sheet to the 1.8 m sales room and the wider
+office required different proportions on the texture.
+
+The current 2048² street atlas has 68 disjoint cells in the CPU canvas
+check. The two trams use different destinations. The fridge area now
+holds eight label and ticket pairs plus a thermostat. The new layout
+leaves the upper-room dressing on a separate random sequence.
+
+## Light and surface checks
+
+The noodle shop had a single fill above the pendants and 740 mm off
+their centre line. It cast light upward through the shades. Each shade
+now has a downward source at 2.18 m, 25 mm below its luminous disk, with
+intensity 1.4 and range 4.6 m. A local cosine and distance estimate at
+the worktop centre gave 2.68 scene units for the old light and disks,
+0.87 for the revised disks alone, 2.78 with the three fills and 4.56
+when trying 2.7 per fill. These are estimates of incident light from
+those fixtures before tone mapping.
+
+The [emitter pass](../../src/world/Emitters.js) can sample the UV area of
+each lit face and use the same vertex tint as its shader. The first
+instrumented layout had 91 lit cards covering 77.32 m². Full-crop means
+in linear light ranged from 0.014 for the noodle fascia and 0.020 for the
+amber destination to 0.542 for the map and 0.672 for fares. The fixed
+0.35 white estimate overstated dark signs and missed the colour of the
+spill. Tests decode sRGB before averaging, apply the card tint and weight
+by surface area. These values precede the material's 1.15 emission gain.
+The first version of the sampler, with a regular 16 × 16 pattern, averaged
+0.19755 against 0.20019 from the full crops. The dot matrix aliased with
+the regular grid and measured only 0.012.
+
+[GLSL Studies applies R₂ to subpixel offsets](https://github.com/gokayfem/glsl-studies/blob/fbd8580b87b6b29578f3a4a0f9249128a7de64c9/showcases/volume/fn-252-distanceFog.glsl#L241-L244).
+Here, fold a two-dimensional R₂ sequence into a triangle by reflecting
+samples across the diagonal. The same sequence visits the dark background
+and the narrow bright dots without repeatedly landing between rows. A
+comparison of regular, Halton, R₂ and golden-ratio sample patterns led to
+576 samples per face at emitter extraction time. Rendering a frame adds
+no sampling work for this measurement.
+
+Before the smaller signs and physical drinks, 92 lit cards occupied
+74.14 m². After the shop pass, 54 cards covered 48.73 m². The smaller
+menus bring those same 108 triangles down to 39.62 m². The sampled mean
+is 0.14019 against 0.14005 for the full crops. The area-weighted mean
+absolute error per card fell from 0.25755 with fixed white to 0.00065.
+This compares emitted artwork in one CPU font rasteriser before the
+material's gain. Browser text rendering can change the numbers.
+
+To isolate the change in illumination, exchange just the four menu
+triangles in the extracted lights. Evaluate the [lamp grid](../../src/world/LampBake.js)
+at the 48 surrounding nodes per shop, then interpolate for an upward
+normal at 49 points along each worktop in three rows 180 mm apart.
+The estimated light loss at the grill was 0.69% at the median and
+1.42% at worst. At the noodle bar it was 2.03% and 2.98% respectively.
+The existing fixtures still cover both counters. This local calculation
+precedes texture quantisation, reflections, contact shadows and exposure.
+
+**Rain at the window.** The invisible surfaces used to spread light from
+lamps were also catching rain. To check the [rain cover](../../src/world/ambience/Weather.js),
+run the roof pass with the loaded level, project the visible triangles
+from above and find the highest point at each 125 mm cell centre.
+On the 704 × 656 grid, 679 samples hit pole light volumes and 1,593 hit
+lantern light volumes. Filtering these volumes after turning off visibility
+culling lowered exactly those 2,272 samples. This freed 31.16 m² above a
+1.67 m eye. The result agreed with visibility culling initially on or off.
+Of the 270 samples in a 2.15 × 1.89 m patch centred at x −22.50, z 24.08
+outside the checkout, 67 that hit light volumes now hit pavement. All
+1,554 samples in a 9.20 × 2.67 m rectangle centred at x −19.40, z 27.07
+inside the shop have cover at 3.10 m or higher. This CPU check measures
+geometry and leaves droplet visibility to a separate screen inspection.
+
+A traced 30-eye scan originally found 199 visible triangle pairs directly
+in Street and 10 more from its calls into the finish layer. Repairing
+the joints revealed further clashes in a ceiling, a side lining and a
+poster rail. The latest scan found zero visible pairs with a Street
+caller. A construction check also found 22 inverted box dimensions in
+the original linings, skirting and trim. All are now positive.
+
+The [workplace views](../../tools/qa/workplaces.mjs) include the grill
+window angle. An additional inspection repeated 51 Tideway positions
+at eye heights of 0.52, 1.10, 1.18 and 1.65 m above the starting feet.
+That earlier overlap test reported zero visible pairs across the 204
+eyes. The later 90-position standing survey found two duplicate facets at
+snack-bag corners. Splitting the affected corners into the body of the
+packet cleared both in a repeat. The repeat had no findings in the street,
+newsagent, tram or harbour builders. Work on separate hall and pier
+fittings was still in progress at the time.
+
+A further check kept the loaded triangles crossing the grill frontage
+between x 21.55 and 33.33, z 23.19 and 28.61 and y 0.10 and 2.50 m.
+The same overlap scanner found zero visible pairs in this crop at 236
+eye positions. These included the five close angles, plus standing,
+crouching and prone views at quarter-metre spacing along the two
+pavement lines z 23.96 and 24.84 where the player could stand.
+
+Run these from the repository root.
+
+```sh
+node --check src/world/maps/TidewayStreet.js
+node --test tools/qa/tideway_news.test.mjs
+node tools/qa/tideway_harbour.mjs --check
+node tools/qa/map_overlap.mjs --visible tideway
+```
+
+The scan tests projected intersection area of at least 0.0001 m² and
+plane separation within 0.05 mm. It reports unoccluded front-facing
+pairs projecting to at least half a square pixel at a 1000 px focal
+length. The result depends on the eyes sampled.
+
+## Repeating the street inspection
+
+These are player positions at foot level in metres with yaw and pitch in radians. Set rain,
+1088 × 612, fixed native resolution, no upscaling, and the listed
+horizontal field of view. Let each shot settle for eight frames.
+
+| View | Feet (x, y, z) | Yaw | Pitch | Field |
+| --- | --- | --- | --- | --- |
+| Approach | 0, 0.02, 20.80 | −1.7521 | 0.0123 | 95° |
+| Frontages | −7.62, 0.27, 23.52 | −2.2188 | 0.1506 | 91° |
+| Checkout | −22.42, 0.14, 24.07 | 2.9860 | −0.3239 | 62° |
+| Gully | −1.20, 0.02, 20.93 | −3.0327 | −0.7277 | 62° |
+| West booth | −29.95, 0.02, 16.48 | 1.1850 | −0.0426 | 80° |
+| Platform case | −0.90, 0.27, 16.30 | 1.0906 | −0.2197 | 94° |
+| Worktop | −22.165, 0.14, 24.81 | 2.9810 | −0.2496 | 62° |
+| Confectionery | −22.37, 0.14, 24.93 | 3.0950 | −0.6279 | 68° |
+| Collection tin | −23.72, 0.14, 24.81 | −2.8807 | −0.3302 | 54° |
+| West desk hours | −30.38, 0.02, 19.55 | 1.5708 | 0.0132 | 75° |
+| Mart door | −18.24, 0.272, 23.72 | −2.4245 | 0.0178 | 94° |
+| Oblique sight line, geometry only | −21.19, 0.14, 23.77 | 2.6339 | −0.1506 | 76° |
+| Grill chiller | 24.30, 0.14, 24.12 | 2.8332 | −0.1442 | 52° |
+| Grill counter | 26, 0.14, 24.16 | 3.1416 | −0.2111 | 66° |
+| Grill reflection | 28, 0.14, 24.84 | 1.9228 | −0.0362 | 54° |
+| Cold wells | 26.82, 0.14, 24.79 | −2.7833 | −0.2849 | 55° |
+
+For the reflection angle use `node tools/qa/workplaces.mjs tideway grillGlass --rain`.
+This six-frame inspection sets its own 54° field. The two windows project
+near x 521–560 and y 217–381. Trace the centre seal down to the solid
+lower panels. Compare with the opposite platform side where both cars
+have open doors.
+
+To repeat the full shop pass, use the following standing views together.
+
+```sh
+node tools/qa/workplaces.mjs tideway grillGlass newsDoor newsRack newsRegister chiller grillChiller grillCounter frontages --rain
+node tools/qa/workplaces.mjs tideway grillWells grillCounter grillGlass grillChiller --rain
+```
